@@ -1,10 +1,9 @@
 ---
 title: "Vladi"
-weight: 5
+weight: 2
 draft: false
-# description: "All the front matter variables available in Blowfish."
 slug: "meettheteam"
-tags: ["DevOps","Solution"]
+tags: ["Team"]
 series_order: 3
 ---
 ### Vladi
