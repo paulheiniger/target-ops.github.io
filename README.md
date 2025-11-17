@@ -255,29 +255,6 @@ We welcome contributions! Please:
 This project is proprietary and confidential to Target-Ops.
 
 ---
-
-## 🌐 Links
-
-- **Website**: [target-ops.io](https://target-ops.io)
-- **GitHub**: [@target-ops](https://github.com/target-ops)
-- **LinkedIn**: [Target-Ops](https://www.linkedin.com/company/target-ops)
-- **Dev.to**: [target-ops](https://dev.to/target-ops)
-- **Slack**: [Join Community](https://join.slack.com/t/target-ops/shared_invite/zt-2kxdr9djp-YoQSCoRzARa9psxO8aYoaQ)
-- **Telegram**: [targetops](https://t.me/targetops)
-
----
-
-## 📞 Support
-
-Need help? Reach out to us:
-- **Slack**: Join our community
-- **Email**: contact@target-ops.io
-- **LinkedIn**: Message our company page
-
----
-
-<p align="center">
-  Made with ❤️ by the Target-Ops Team
 </p>
 
 <p align="center">
