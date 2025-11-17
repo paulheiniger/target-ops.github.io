@@ -253,7 +253,6 @@ We welcome contributions! Please:
 ## 📄 License
 
 This project is proprietary and confidential to Target-Ops.
-
 ---
 </p>
 
